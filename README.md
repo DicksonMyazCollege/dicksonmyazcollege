@@ -1,16 +1,20 @@
-## Hi there 👋
+# Aerospace Engineering Concept Webpage
 
-<!--
-**DicksonMyazCollege/dicksonmyazcollege** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A static HTML and CSS practice project hosted with GitHub Pages. This site is a **fictional concept page** created for web development learning and is not affiliated with a real institution.
 
-Here are some ideas to get you started:
+## Features
+- Simple, responsive HTML structure
+- Custom page styling with CSS
+- Hosted publicly via GitHub Pages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Files Included
+- `index.html` — Main webpage containing the layout and text content.
+- `README.md` — Project overview and setup details.
+
+## How to View
+Visit the live page through the GitHub Pages link in this repository's **Settings → Pages** section, or download `index.html` and open it in any web browser.
+
+## Future Ideas
+- Add separate sections for design notes or sample coursework
+- Include responsive navigation links
+- Practice updating styles with an external `style.css` file
