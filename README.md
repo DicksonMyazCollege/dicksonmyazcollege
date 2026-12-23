@@ -1,6 +1,4 @@
-# The Institute of Extremely Specific Aerospace Engineering
-
-> **Satire notice:** This college, its people and its facilities are entirely fictional.
+# Dickson Myaz College of Aerospace Engineering
 
 Reach beyond the horizon at our Institute. Students design, build and test aircraft, rockets and satellites in advanced labs, guided by expert faculty. Through industry partnerships, hands-on research and real-world projects, we prepare tomorrow’s innovators to shape the future of flight and space exploration.
 
@@ -31,8 +29,9 @@ Reach beyond the horizon at our Institute. Students design, build and test aircr
 
 | Project | Description | Repository |
 |---|---|---|
-| Project Toast | A heat shield tested on bread | Coming soon |
-| HingeWatch | Monitoring the one hinge | Classified |
+| Project Toast | The student made a decent toast, slightly burnt | Classified |
+| HingeWatch | Monitoring that one hinge | Classified |
+| Grinder | not to be confused with Grindr, a website made for grinding coffee beans | Coming Soon |
 
 ## Get Involved
 
